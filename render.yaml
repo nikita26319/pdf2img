@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: pdf2img
+    runtime: docker
+    plan: free
+    dockerContext: .
+    dockerfilePath: ./Dockerfile
